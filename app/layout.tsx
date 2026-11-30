@@ -42,7 +42,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`dark scroll-smooth ${playfair.variable} ${jakarta.variable}`}>
-      <body className="font-sans antialiased selection:bg-pink-500/30 selection:text-pink-200">
+      <body className="font-sans antialiased selection:bg-pink-500/30 selection:text-pink-200 test">
         {children}
       </body>
     </html>
