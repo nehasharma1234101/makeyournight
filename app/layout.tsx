@@ -33,6 +33,9 @@ export const metadata: Metadata = {
     type: 'website',
     siteName: 'Make Your Night Delhi',
   },
+  verification: {
+    google: 'H-G6hNBEfp_i90MjWjhtqFIclAbuYU-Ws5oHRIjyxmo',
+  },
 };
 
 export default function RootLayout({
